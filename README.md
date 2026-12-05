@@ -28,4 +28,13 @@ In `js/data.js` ein Objekt an `COUNTRIES` anhängen (am besten ein vorhandenes L
 | `facts` | beliebige Schlüssel/Wert-Paare für die Infotabelle |
 | `routes` | eine oder mehrere Routen, jeweils `days: [["Ort", "Programm"], …]` |
 
+## Bilder
+
+Jedes Land hat eine gezeichnete SVG-Illustration (`js/scenes.js`), passend zur Landschaft. Eigene Fotos verwenden:
+
+1. Foto in den Ordner `img/` legen, z. B. `img/portugal.jpg` (Querformat, ca. 1200 × 720 px)
+2. In `js/data.js` beim Land `photo: "img/portugal.jpg"` ergänzen
+
+Fehlt die Datei, wird automatisch wieder die Illustration angezeigt. Andere Illustration wählen: `scene: "island"` (Szenen siehe Kopf von `js/scenes.js`).
+
 Alle Angaben ohne Gewähr – Einreisebestimmungen vor jeder Reise beim Auswärtigen Amt prüfen.

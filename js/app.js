@@ -76,7 +76,7 @@
     const m = state.month;
     const top = COUNTRIES.filter(c => c.months[m] >= 2).sort((a, b) => b.months[m] - a.months[m] || a.flight - b.flight);
     document.getElementById("picks").innerHTML = top.length ? top.map(c => `
-      <a class="pick" href="#${c.id}"><b>${esc(c.name)}</b><small>${esc(c.region)} · ${esc(c.flightText)}</small><br>${tagFor(c.months[m])}</a>`).join("")
+      <a class="pick" href="#${c.id}"><div class="ppic">${Scene.picture(c)}</div><b>${esc(c.name)}</b><small>${esc(c.region)} · ${esc(c.flightText)}</small><br>${tagFor(c.months[m])}</a>`).join("")
       : `<p>In diesem Monat ist kein Land der Liste wirklich ideal – schau in den Kalender.</p>`;
 
     document.getElementById("cal").innerHTML = `
@@ -112,6 +112,7 @@
     }
     grid.innerHTML = list.map(c => `
       <a class="card" href="#${c.id}">
+        <div class="pic">${Scene.picture(c)}</div>
         ${isFav(c.id) ? `<span class="star tag t3">Merkliste</span>` : ""}
         <div class="head"><span class="stamp" style="color:${c.color}">${esc(c.code)}</span>
           <div><h3>${esc(c.name)}</h3><span class="mute">${esc(c.region)}</span></div></div>
@@ -140,7 +141,7 @@
           <p>${esc(c.intro)}</p>
           <button class="btn" id="fav"></button>
         </div>
-        <div class="bigstamp" aria-hidden="true">${esc(c.code)}<small>${esc(c.region)}</small></div>
+        <figure class="hpic">${Scene.picture(c)}<div class="bigstamp" aria-hidden="true">${esc(c.code)}<small>${esc(c.region)}</small></div></figure>
       </div>
       <div class="wrap keys">${keyFacts.map(([k, v]) => `<div class="key"><small>${k}</small><b>${esc(v)}</b></div>`).join("")}</div>
       </section>
