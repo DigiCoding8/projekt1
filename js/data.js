@@ -7,7 +7,7 @@
 */
 const COUNTRIES = [
   {
-    id: "portugal", name: "Portugal", code: "PT", region: "Europa", color: "#0b6e4f",
+    id: "portugal", name: "Portugal", code: "PT", region: "Europa", color: "#0b6e4f", beach: true,
     intro: "Atlantikküste, Kachelfassaden und Portwein: kompakt, sicher und ideal für Städte plus Strand.",
     flight: 3, flightText: "ca. 3 h", cost: 2, budget: "70–120 € pro Tag",
     months: [1,1,2,3,3,3,2,2,3,3,1,1],
@@ -69,7 +69,7 @@ const COUNTRIES = [
     }]
   },
   {
-    id: "griechenland", name: "Griechenland", code: "GR", region: "Europa", color: "#1f5fa8",
+    id: "griechenland", name: "Griechenland", code: "GR", region: "Europa", color: "#1f5fa8", beach: true,
     intro: "Antike Stätten, Inselhopping und Tavernen am Meer – ein Klassiker für den Sommer.",
     flight: 3, flightText: "ca. 3 h", cost: 2, budget: "80–140 € pro Tag",
     months: [0,0,1,2,3,3,2,2,3,2,1,0],
@@ -100,7 +100,7 @@ const COUNTRIES = [
     }]
   },
   {
-    id: "kroatien", name: "Kroatien", code: "HR", region: "Europa", color: "#1b4f8c",
+    id: "kroatien", name: "Kroatien", code: "HR", region: "Europa", color: "#1b4f8c", beach: true,
     intro: "Kristallklares Meer, Inseln und Nationalparks – mit dem Auto gut erreichbar.",
     flight: 2, flightText: "ca. 1,5 h (oder 8–12 h mit dem Auto)", cost: 2, budget: "80–130 € pro Tag",
     months: [0,0,1,2,3,3,2,2,3,2,0,0],
@@ -228,7 +228,7 @@ const COUNTRIES = [
     }]
   },
   {
-    id: "thailand", name: "Thailand", code: "TH", region: "Asien", color: "#2d2a6e",
+    id: "thailand", name: "Thailand", code: "TH", region: "Asien", color: "#2d2a6e", beach: true,
     intro: "Tempel, Streetfood und Traumstrände – der Einstieg in Südostasien schlechthin.",
     flight: 11, flightText: "ca. 10,5–11 h (Direktflug)", cost: 1, budget: "40–90 € pro Tag",
     months: [3,3,2,1,1,1,1,1,1,1,2,3],
@@ -329,6 +329,271 @@ const COUNTRIES = [
         ["Death Valley", "Zabriskie Point, Badwater Basin, Mesquite Dunes"],
         ["Zurück nach LA", "Fahrt durch die Mojave-Wüste, Abend in Malibu"],
         ["Abreise", "Abflug ab Los Angeles"]
+      ]
+    }]
+  },
+
+  /* ---------- Strandziele ---------- */
+  {
+    id: "kanaren", name: "Kanarische Inseln", code: "IC", region: "Europa", color: "#c27a12", beach: true,
+    intro: "Ewiger Frühling vor Afrikas Küste: Vulkane, Lorbeerwälder und Strände – auch im Winter warm.",
+    flight: 5, flightText: "ca. 4,5 h", cost: 2, budget: "80–130 € pro Tag",
+    months: [2,2,3,3,3,2,2,2,3,3,3,2],
+    bestNote: "Ganzjährig möglich, ideal im Frühjahr und Herbst. Im Winter 20–23 °C an Land – das klassische Winter-Sonnenziel. Das Meer bleibt mit 18–23 °C eher frisch. Im Sommer starker Passatwind, vor allem auf Fuerteventura.",
+    facts: {
+      Hauptstadt: "Madrid (Spanien); Inselhauptstädte Santa Cruz und Las Palmas", Sprache: "Spanisch", Währung: "Euro (EUR)",
+      Zeitverschiebung: "−1 h zu Deutschland", Einreise: "Personalausweis oder Reisepass (EU)",
+      Strom: "Typ C/F, 230 V – kein Adapter nötig", Notruf: "112", Trinkgeld: "5–10 %, Aufrunden üblich",
+      Verkehr: "Rechtsverkehr; Mietwagen günstig", Baden: "Wasser 18–23 °C; an der Nordküste starke Strömungen",
+      Gesundheit: "Keine besonderen Impfungen; starke UV-Strahlung"
+    },
+    highlights: ["Teide-Nationalpark auf Teneriffa", "Masca-Schlucht", "Anaga-Gebirge", "Lorbeerwald Garajonay auf La Gomera", "Naturpools an der Nordküste"],
+    pros: ["Auch im Winter warm", "Keine Zeitverschiebung von Bedeutung", "Strand und Wandern ideal kombinierbar", "Sieben Inseln mit sehr unterschiedlichem Charakter", "Viele Direktflüge ab Deutschland"],
+    cons: ["Meer kühler als im Mittelmeer im Sommer", "Viele dunkle Lavastrände", "Touristenhochburgen im Süden verbaut", "Wind und Wolken an der Nordseite", "Zunehmende Proteste gegen Massentourismus"],
+    tips: ["Teide-Gipfel nur mit kostenloser Genehmigung (vorab online)", "Masca-Wanderung mit Reservierung", "Wolkenstimmung? Einfach die Inselseite wechseln – das Wetter ist oft ganz anders"],
+    routes: [{
+      title: "Teneriffa und La Gomera", days: [
+        ["Teneriffa Süd", "Ankunft, Unterkunft an der Westküste (Los Gigantes), Sonnenuntergang"],
+        ["Los Gigantes", "Bootstour zu Delfinen und Walen vor den Klippen, Strandnachmittag"],
+        ["Masca", "Wanderung durch die Masca-Schlucht, Abend in Garachico"],
+        ["Teide", "Seilbahn auf den Teide, Wanderung in der Mondlandschaft"],
+        ["La Gomera", "Fähre ab Los Cristianos, Valle Gran Rey"],
+        ["La Gomera", "Lorbeerwald im Nationalpark Garajonay, Aussicht am Mirador de Abrante"],
+        ["Puerto de la Cruz", "Fähre zurück, Lago Martiánez, Naturpools"],
+        ["Anaga", "Wanderung im Anaga-Gebirge, Strand Playa de las Teresitas"],
+        ["La Laguna", "Altstadt (UNESCO), Tapas in Santa Cruz"],
+        ["Abreise", "Morgens Strand El Médano, Abflug"]
+      ]
+    }]
+  },
+  {
+    id: "tuerkei", name: "Türkei – Lykische Küste", code: "TR", region: "Europa", color: "#c8102e", beach: true,
+    intro: "Türkisblaue Buchten, antike Ruinen am Strand und herzliche Gastfreundschaft an der Südküste.",
+    flight: 4, flightText: "ca. 3,5 h nach Antalya", cost: 2, budget: "60–110 € pro Tag",
+    months: [0,0,1,2,3,3,2,2,3,3,1,0],
+    bestNote: "Mai/Juni und September/Oktober sind ideal: warmes Meer (bis 27 °C), angenehme Temperaturen. Juli/August oft über 35 °C und voll. Von Dezember bis März regnerisch, Badeorte im Winterschlaf.",
+    facts: {
+      Hauptstadt: "Ankara", Sprache: "Türkisch", Währung: "Türkische Lira (TRY) – Kurs schwankt stark",
+      Zeitverschiebung: "+2 h (Winter), +1 h (Sommer)", Einreise: "Reisepass oder Personalausweis, visumfrei bis 90 Tage",
+      Strom: "Typ C/F, 230 V – kein Adapter nötig", Notruf: "112", Trinkgeld: "5–10 % in Restaurants",
+      Verkehr: "Rechtsverkehr; Küstenstraße D400 kurvig", Baden: "Wasser bis 27 °C, sehr klar",
+      Gesundheit: "Keine besonderen Impfungen"
+    },
+    highlights: ["Altstadt Kaleiçi in Antalya", "Versunkene Stadt Kekova", "Strand Kaputaş", "Lagune von Ölüdeniz", "Antike Stadt und Dünenstrand von Patara"],
+    pros: ["Sehr warmes, klares Meer", "Antike und Strand direkt nebeneinander", "Viele Direktflüge, kurze Anreise", "Hervorragende Küche", "Pauschal und individuell gleich gut"],
+    cons: ["Große Hotelburgen um Antalya und Side", "Preise vor Ort durch Inflation unberechenbar", "Hochsommer sehr heiß", "Lange Fahrten auf der Küstenstraße", "Beliebte Buchten im Sommer voll"],
+    tips: ["Mietwagen lohnt sich für die Lykische Küste", "Bootstouren in Kaş statt in großen Badeorten buchen", "Kartenzahlung meist möglich, für Märkte Bargeld in Lira"],
+    routes: [{
+      title: "Von Antalya nach Fethiye", days: [
+        ["Antalya", "Ankunft, Altstadt Kaleiçi, Hadrianstor, Hafen"],
+        ["Antalya", "Antike Stadt Perge, Düden-Wasserfälle, Strand Konyaaltı"],
+        ["Çıralı & Olympos", "Ruinen am Strand, abends die ewigen Flammen der Chimaira"],
+        ["Kaş", "Fahrt über die Küstenstraße, Altstadt und Hafen von Kaş"],
+        ["Kekova", "Bootstour über die versunkene Stadt, Burg von Simena"],
+        ["Kaputaş", "Badetag an der Traumbucht, Abend in Kaş"],
+        ["Patara", "Antike Stadt und 18 km Dünenstrand"],
+        ["Saklıkent → Fethiye", "Wanderung durch die Schlucht, weiter nach Fethiye"],
+        ["Ölüdeniz", "Blaue Lagune, Paragliding vom Babadağ (optional)"],
+        ["Abreise", "Felsengräber von Fethiye, Abflug ab Dalaman"]
+      ]
+    }]
+  },
+  {
+    id: "zypern", name: "Zypern", code: "CY", region: "Europa", color: "#c26a1e", beach: true,
+    intro: "Sonneninsel mit der längsten Badesaison im Mittelmeer, Bergklöstern und antiken Mosaiken.",
+    flight: 4, flightText: "ca. 3,5–4 h", cost: 2, budget: "80–130 € pro Tag",
+    months: [1,1,2,3,3,3,2,2,3,3,2,1],
+    bestNote: "April bis Juni und September bis Anfang November sind ideal – das Meer ist bis in den November warm genug zum Baden. Juli/August heiß (oft 35–40 °C im Inland). Im Winter mild, aber zum Baden zu kalt.",
+    facts: {
+      Hauptstadt: "Nikosia", Sprache: "Griechisch, Türkisch; Englisch weit verbreitet", Währung: "Euro (EUR) im Süden",
+      Zeitverschiebung: "+1 h zu Deutschland", Einreise: "Personalausweis oder Reisepass (EU); Grenzübertritt in den Norden mit Ausweis",
+      Strom: "Typ G, 240 V – Adapter nötig", Notruf: "112", Trinkgeld: "ca. 10 %, wenn kein Service enthalten",
+      Verkehr: "Linksverkehr; Mietwagenversicherung gilt oft nicht im Norden", Baden: "Wasser bis 28 °C, Saison bis November",
+      Gesundheit: "Keine besonderen Impfungen"
+    },
+    highlights: ["Mosaiken im Archäologischen Park Paphos", "Felsen der Aphrodite", "Blaue Lagune auf der Akamas-Halbinsel", "Kloster Kykkos im Troodos-Gebirge", "Kap Greco und Strände von Ayia Napa"],
+    pros: ["Sehr lange Badesaison", "Viele Sonnentage", "Englisch wird überall verstanden", "Kultur, Berge und Strand auf kleiner Fläche", "Euro und EU-Standards"],
+    cons: ["Linksverkehr und Adapter nötig", "Hochsommer sehr heiß", "Ayia Napa im Sommer laut und partylastig", "Wenig ÖPNV – Mietwagen fast Pflicht", "Teilung der Insel macht Planung komplexer"],
+    tips: ["Für Fahrten in den Norden eine Zusatzversicherung an der Grenze abschließen", "Troodos-Gebirge an heißen Tagen als Abkühlung nutzen", "Halloumi und Meze in Dorftavernen probieren"],
+    routes: [{
+      title: "Rundreise in 9 Tagen", days: [
+        ["Larnaka", "Ankunft, Promenade Finikoudes, Kirche Agios Lazaros"],
+        ["Kap Greco", "Meereshöhlen, Strände Konnos und Fig Tree Bay"],
+        ["Nikosia", "Altstadt, Grenzübergang Ledra Street, Büyük Han im Norden"],
+        ["Troodos", "Bergdörfer, Kloster Kykkos, Wanderung zum Caledonia-Wasserfall"],
+        ["Paphos", "Archäologischer Park mit Mosaiken, Königsgräber"],
+        ["Akamas", "Bootstour zur Blauen Lagune, Bad der Aphrodite"],
+        ["Paphos", "Badetag an der Coral Bay, Sonnenuntergang am Hafen"],
+        ["Aphrodite-Felsen", "Petra tou Romiou, antikes Kourion über dem Meer"],
+        ["Abreise", "Salzsee von Larnaka mit Flamingos (im Winter), Abflug"]
+      ]
+    }]
+  },
+  {
+    id: "aegypten", name: "Ägypten – Rotes Meer", code: "EG", region: "Afrika", color: "#a8742a", beach: true,
+    intro: "Korallenriffe, Wintersonne und die Tempel von Luxor – günstig und nur gut vier Flugstunden entfernt.",
+    flight: 5, flightText: "ca. 4,5 h nach Hurghada", cost: 1, budget: "50–100 € pro Tag",
+    months: [2,2,3,3,2,1,1,1,2,3,3,2],
+    bestNote: "Oktober/November und März/April sind ideal: warm, aber nicht heiß, Wasser 23–27 °C. Im Winter tagsüber angenehm, abends kühl und windig. Im Sommer über 40 °C – nur für Hitzefeste, für Luxor ungeeignet.",
+    facts: {
+      Hauptstadt: "Kairo", Sprache: "Arabisch; Englisch in Urlaubsorten", Währung: "Ägyptisches Pfund (EGP); Euro/Dollar oft akzeptiert",
+      Zeitverschiebung: "+1 h zu Deutschland", Einreise: "Reisepass (oder Personalausweis mit Passbild), Visum bei Ankunft oder als E-Visum",
+      Strom: "Typ C/F, 220 V – kein Adapter nötig", Notruf: "Polizei 122, Rettung 123, Touristenpolizei 126", Trinkgeld: "Bakschisch für fast jeden Dienst erwartet",
+      Verkehr: "Rechtsverkehr; besser Transfer oder Taxi statt Mietwagen", Baden: "Wasser 22–29 °C, Riffschuhe sinnvoll",
+      Gesundheit: "Hepatitis A empfohlen; nur abgefülltes Wasser, Vorsicht bei Rohkost"
+    },
+    highlights: ["Hausriffe und Giftun-Inseln", "Tauchen im Roten Meer", "Karnak- und Luxor-Tempel", "Tal der Könige", "Lagunenstadt El Gouna"],
+    pros: ["Warm im Winter", "Eines der besten Schnorchel- und Tauchreviere", "Sehr günstige Pauschalangebote", "Weltkulturerbe Luxor als Ausflug", "Kurzer Flug für so viel Sonne"],
+    cons: ["Ständiges Bakschisch und Verkaufsdruck", "Hotelanlagen oft abgeschottet vom Land", "Hitze im Sommer", "Magen-Darm-Probleme häufig", "Reise- und Sicherheitshinweise beachten (z. B. Nordsinai)"],
+    tips: ["Kleine Scheine für Trinkgelder bereithalten", "Hotel mit gutem Hausriff wählen – das spart Bootstouren", "Für Luxor früh starten, Tal der Könige vor der Mittagshitze"],
+    routes: [{
+      title: "Riff und Pharaonen", days: [
+        ["Hurghada", "Ankunft, Hotel am Hausriff, erster Schnorchelgang"],
+        ["Hausriff", "Strandtag, Schnorcheln, abends Marina"],
+        ["Giftun-Inseln", "Bootstour mit Schnorchelstopps, Delfine mit Glück"],
+        ["Luxor Ostufer", "Transfer (ca. 4 h), Karnak-Tempel, abends Luxor-Tempel beleuchtet"],
+        ["Luxor Westufer", "Heißluftballon zum Sonnenaufgang (optional), Tal der Könige, Hatschepsut-Tempel"],
+        ["Zurück ans Meer", "Memnonkolosse, Rückfahrt nach Hurghada"],
+        ["Tauchen", "Schnuppertauchen oder Tauchgang an einem Riff"],
+        ["Wüste", "Quad- oder Jeeptour in die Wüste, Abend im Beduinendorf"],
+        ["El Gouna", "Lagunen, Altstadt Kafr, Kitesurfen ausprobieren"],
+        ["Abreise", "Letztes Schnorcheln, Abflug ab Hurghada"]
+      ]
+    }]
+  },
+  {
+    id: "kapverden", name: "Kap Verde", code: "CV", region: "Afrika", color: "#1a5aa3", beach: true,
+    intro: "Weiße Strände, Wind und Wanderinseln im Atlantik – ganzjährig warm, mit kaum Zeitverschiebung.",
+    flight: 6, flightText: "ca. 6 h", cost: 2, budget: "70–120 € pro Tag",
+    months: [2,2,3,3,3,3,2,1,1,3,3,2],
+    bestNote: "Ganzjährig 25–30 °C. Ideal von März bis Juni und Oktober/November. Von Dezember bis März viel Wind (perfekt für Kitesurfer), von August bis Oktober Regenzeit mit schwülen Tagen.",
+    facts: {
+      Hauptstadt: "Praia", Sprache: "Portugiesisch, Kreolisch", Währung: "Escudo (CVE), fest an den Euro gebunden",
+      Zeitverschiebung: "−2 h (Winter), −3 h (Sommer)", Einreise: "Reisepass, visumfrei; vorab online registrieren und Flughafengebühr (EASE) zahlen",
+      Strom: "Typ C/F, 220 V – kein Adapter nötig", Notruf: "Polizei 132, Rettung 130", Trinkgeld: "ca. 10 % in Restaurants",
+      Verkehr: "Rechtsverkehr; Sammeltaxis (Aluguer) günstig", Baden: "Wasser 21–27 °C, teils starke Brandung",
+      Gesundheit: "Keine Pflichtimpfungen; Mückenschutz (Dengue)"
+    },
+    highlights: ["Strand von Santa Maria auf Sal", "Salzsee im Vulkankrater Pedra de Lume", "Musikstadt Mindelo", "Wanderungen auf Santo Antão", "Dünen von Boa Vista"],
+    pros: ["Ganzjährig warm", "Kaum Zeitverschiebung", "Weltklasse-Revier für Kite- und Windsurfer", "Entspannte, sichere Atmosphäre", "Jede Insel anders"],
+    cons: ["Inselhopping durch seltene Flüge und Fähren aufwendig", "Starker Wind im Winter", "Sal und Boa Vista stark auf All-inclusive ausgerichtet", "Wenig Schatten an den Stränden", "Infrastruktur teils einfach"],
+    tips: ["EASE-Registrierung mindestens 5 Tage vor Abreise erledigen", "Inlandsflüge und Fähren früh buchen und Puffer einplanen", "Für Santo Antão feste Wanderschuhe mitnehmen"],
+    routes: [{
+      title: "Strand und Wanderinseln", days: [
+        ["Sal", "Ankunft, Santa Maria, Pier und Strand"],
+        ["Sal", "Salzsee Pedra de Lume, Floating im Kratersee, Blue Eye"],
+        ["Sal", "Kitesurf-Schnupperkurs oder Strandtag, Haie in Shark Bay (barfuß im flachen Wasser)"],
+        ["São Vicente", "Inlandsflug, Mindelo mit Livemusik am Abend"],
+        ["São Vicente", "Monte Verde, Strand Baía das Gatas"],
+        ["Santo Antão", "Fähre (1 h), Fahrt über die Bergstraße nach Ribeira Grande"],
+        ["Santo Antão", "Wanderung durch das Tal von Paúl"],
+        ["Santo Antão", "Küstenwanderung Ponta do Sol – Fontainhas"],
+        ["Mindelo", "Fähre zurück, Fischmarkt, letzter Abend in der Musikbar"],
+        ["Abreise", "Flug über Sal nach Deutschland"]
+      ]
+    }]
+  },
+  {
+    id: "malediven", name: "Malediven", code: "MV", region: "Asien", color: "#0a8fa3", beach: true,
+    intro: "Puderzuckerstrände, Lagunen in allen Blautönen und Riffe voller Leben – Inseltraum pur.",
+    flight: 10, flightText: "ca. 10 h (meist mit Umstieg)", cost: 4, budget: "120 € (Lokalinsel) bis 600 €+ (Resort) pro Tag",
+    months: [3,3,3,3,1,1,1,1,1,2,2,3],
+    bestNote: "Dezember bis April: Trockenzeit mit ruhigem Meer und bester Sicht unter Wasser. Mai bis Oktober Südwestmonsun mit Schauern, dafür günstigere Preise und Mantas/Walhaie an manchen Atollen. Wasser ganzjährig 27–30 °C.",
+    facts: {
+      Hauptstadt: "Malé", Sprache: "Dhivehi; Englisch verbreitet", Währung: "Rufiyaa (MVR); US-Dollar überall akzeptiert",
+      Zeitverschiebung: "+4 h (Winter), +3 h (Sommer)", Einreise: "Reisepass, kostenloses Visum bei Ankunft (30 Tage); Online-Formular IMUGA vor Abflug",
+      Strom: "Typ G (teils D), 230 V – Adapter nötig", Notruf: "Polizei 119, Rettung 102", Trinkgeld: "Servicegebühr meist enthalten, zusätzlich üblich",
+      Verkehr: "Transfer per Speedboot oder Wasserflugzeug", Baden: "Wasser 27–30 °C ganzjährig",
+      Gesundheit: "Keine Pflichtimpfungen; Riff-sichere Sonnencreme"
+    },
+    highlights: ["Hausriff-Schnorcheln mit Schildkröten", "Sandbänke mitten im Ozean", "Mantas und Walhaie", "Wasserbungalow im Resort", "Biolumineszenz am Strand (mit Glück)"],
+    pros: ["Einige der schönsten Strände der Welt", "Spektakuläre Unterwasserwelt", "Perfekt zum Abschalten", "Lokalinseln als günstigere Alternative", "Sehr sicher"],
+    cons: ["Resorts extrem teuer", "Wenig Kultur und Abwechslung", "Alkohol nur in Resorts und auf Safaribooten", "Auf Lokalinseln Bikini nur am Touristenstrand", "Stark vom Klimawandel bedroht"],
+    tips: ["Lokalinsel und Resort kombinieren spart viel Geld", "Resort nach Qualität des Hausriffs auswählen", "Wasserflugzeug-Transfers nur tagsüber – Ankunftszeit beachten"],
+    routes: [{
+      title: "Lokalinsel und Resort", days: [
+        ["Malé", "Ankunft, Speedboot zur Lokalinsel (z. B. Maafushi oder Thulusdhoo)"],
+        ["Lokalinsel", "Bikini-Strand, Schnorcheln am Riff"],
+        ["Sandbank", "Ausflug zur Sandbank mit Picknick, Delfin-Tour am Abend"],
+        ["Schnorcheltour", "Schildkröten, Ammenhaie und Rochen"],
+        ["Lokalinsel", "Tauchgang oder Surfen, Inselleben kennenlernen"],
+        ["Resort", "Transfer per Wasserflugzeug, Wasserbungalow beziehen"],
+        ["Resort", "Hausriff, Spa, Sonnenuntergang auf dem Steg"],
+        ["Resort", "Mantas oder Walhai-Ausflug (je nach Atoll und Saison)"],
+        ["Resort", "Kajak, Stand-up-Paddling, Abendessen am Strand"],
+        ["Abreise", "Transfer nach Malé, Abflug"]
+      ]
+    }]
+  },
+  {
+    id: "mexiko-yucatan", name: "Mexiko – Yucatán", code: "MX", region: "Amerika", color: "#00796b", beach: true,
+    intro: "Karibikstrände, Maya-Pyramiden und kristallklare Cenoten – Strandurlaub mit Abenteuer.",
+    flight: 12, flightText: "ca. 11–12 h nach Cancún", cost: 2, budget: "70–140 € pro Tag",
+    months: [3,3,3,3,2,1,1,1,0,1,2,3],
+    bestNote: "Dezember bis April: trocken, sonnig, angenehm warm. Juni bis November Hurrikansaison mit Höhepunkt im September/Oktober. Von etwa April bis August kann Sargassum-Seegras an die Karibikstrände treiben.",
+    facts: {
+      Hauptstadt: "Mexiko-Stadt", Sprache: "Spanisch; Englisch in Urlaubsorten", Währung: "Mexikanischer Peso (MXN)",
+      Zeitverschiebung: "−6 h (Winter), −7 h (Sommer) in Quintana Roo", Einreise: "Reisepass, visumfrei als Tourist",
+      Strom: "Typ A/B, 127 V – Adapter nötig", Notruf: "911", Trinkgeld: "10–15 % im Restaurant",
+      Verkehr: "Rechtsverkehr; Bodenschwellen (Topes) überall, nachts nicht fahren", Baden: "Wasser 26–29 °C; Sargassum-Prognosen beachten",
+      Gesundheit: "Hepatitis A empfohlen, Mückenschutz (Dengue)"
+    },
+    highlights: ["Ruinen von Tulum über dem Meer", "Chichén Itzá", "Cenoten wie Dos Ojos und Ik Kil", "Lagune der sieben Farben in Bacalar", "Isla Holbox"],
+    pros: ["Karibikstrände und Kultur kombiniert", "Einzigartige Cenoten zum Schwimmen", "Gute Straßen, ideal für Mietwagen", "Großartige Küche", "Viele Direktflüge nach Cancún"],
+    cons: ["Langer Flug", "Sargassum-Seegras im Sommer", "Hurrikansaison", "Tulum und Playa del Carmen teuer geworden", "Sicherheitslage regional beachten"],
+    tips: ["Biologisch abbaubare Sonnencreme für Cenoten verwenden", "In Pesos zahlen – Dollarpreise sind meist schlechter", "Chichén Itzá direkt zur Öffnung besuchen"],
+    routes: [{
+      title: "Karibik und Maya-Welt", days: [
+        ["Playa del Carmen", "Ankunft Cancún, Transfer, Quinta Avenida"],
+        ["Cozumel", "Fähre, Schnorcheln an den Riffen"],
+        ["Tulum", "Maya-Ruinen über dem Meer, Strand Playa Paraíso"],
+        ["Cenoten", "Dos Ojos und Gran Cenote schnorcheln"],
+        ["Bacalar", "Fahrt in den Süden, Lagune der sieben Farben"],
+        ["Bacalar", "Bootstour oder Kajak auf der Lagune"],
+        ["Valladolid", "Lange Fahrt, Kolonialstädtchen, Cenote Suytun"],
+        ["Chichén Itzá", "Pyramide El Castillo früh am Morgen, Cenote Ik Kil"],
+        ["Mérida", "Plaza Grande, Märkte, yucatekische Küche"],
+        ["Uxmal", "Tagesausflug zu den Puuc-Ruinen"],
+        ["Holbox", "Fahrt nach Chiquilá, Fähre nach Holbox"],
+        ["Holbox", "Strand, Flamingos, Walhaie (Juni bis September)"],
+        ["Holbox", "Fahrradtour, Sonnenuntergang an der Punta Coco"],
+        ["Abreise", "Zurück nach Cancún, Abflug"]
+      ]
+    }]
+  },
+  {
+    id: "bali", name: "Bali (Indonesien)", code: "ID", region: "Asien", color: "#2f7d32", beach: true,
+    intro: "Reisterrassen, Tempel und Surfstrände – die Insel der Götter verbindet Spiritualität und Strandleben.",
+    flight: 16, flightText: "ca. 15–17 h mit Umstieg", cost: 1, budget: "45–100 € pro Tag",
+    months: [1,1,1,2,3,3,3,3,3,2,1,1],
+    bestNote: "Mai bis September ist Trockenzeit: sonnig, weniger schwül, ideal für Strand und Vulkanwanderungen. Juli/August Hochsaison. Von November bis März Regenzeit mit kräftigen Schauern, oft mit Müll an den Stränden.",
+    facts: {
+      Hauptstadt: "Jakarta", Sprache: "Indonesisch, Balinesisch; Englisch in Touristenorten", Währung: "Rupiah (IDR)",
+      Zeitverschiebung: "+7 h (Winter), +6 h (Sommer)", Einreise: "Reisepass (6 Monate gültig), Visum bei Ankunft oder E-Visum (30 Tage, verlängerbar); Bali-Touristenabgabe",
+      Strom: "Typ C/F, 230 V – kein Adapter nötig", Notruf: "112 (Polizei 110, Rettung 118)", Trinkgeld: "5–10 % gern gesehen",
+      Verkehr: "Linksverkehr; Roller nur mit internationalem Führerschein", Baden: "Wasser 27–29 °C; an Surfstränden starke Strömungen",
+      Gesundheit: "Hepatitis A empfohlen, Mückenschutz (Dengue); Vorsicht vor Methanol in gepanschtem Alkohol"
+    },
+    highlights: ["Reisterrassen von Tegallalang und Jatiluwih", "Klippentempel Uluwatu", "Sonnenaufgang auf dem Mount Batur", "Wrack in Tulamben", "Klippen und Mantas auf Nusa Penida"],
+    pros: ["Günstig vor Ort", "Kultur, Natur und Strand auf einer Insel", "Freundliche Menschen", "Gute Unterkünfte in jeder Preisklasse", "Top zum Surfen, Tauchen und für Yoga"],
+    cons: ["Sehr lange Anreise", "Stau und Übertourismus im Süden", "Strände im Süden in der Regenzeit vermüllt", "Magen-Darm-Probleme (Bali Belly)", "Nusa Penida mit holprigen Straßen"],
+    tips: ["Fahrer für Tagestouren mieten statt selbst Roller fahren", "Touristenabgabe vorab online zahlen", "Tempel nur mit Sarong betreten (wird oft verliehen)"],
+    routes: [{
+      title: "Strand, Reisterrassen und Inseln", days: [
+        ["Canggu", "Ankunft, Strand und Sonnenuntergang im Beachclub"],
+        ["Canggu", "Surfkurs, Tempel Tanah Lot zum Sonnenuntergang"],
+        ["Uluwatu", "Klippenstrände Padang Padang, Tempel und Kecak-Tanz"],
+        ["Ubud", "Fahrt ins Landesinnere, Affenwald, Palast"],
+        ["Ubud", "Reisterrassen Tegallalang, Wassertempel Tirta Empul"],
+        ["Ubud", "Kochkurs oder Wanderung über den Campuhan Ridge"],
+        ["Mount Batur", "Nächtlicher Aufstieg zum Sonnenaufgang, heiße Quellen"],
+        ["Norden", "Wasserfälle Sekumpul, Tempel Ulun Danu Bratan"],
+        ["Amed", "Fahrt an die Ostküste, Schnorcheln am Riff"],
+        ["Tulamben", "Tauchen oder Schnorcheln am Wrack der USAT Liberty"],
+        ["Nusa Penida", "Speedboot ab Sanur, Kelingking-Klippe"],
+        ["Nusa Penida", "Schnorcheln mit Mantas, Crystal Bay"],
+        ["Sanur", "Zurück, entspannter Strandtag"],
+        ["Abreise", "Abflug ab Denpasar"]
       ]
     }]
   }
